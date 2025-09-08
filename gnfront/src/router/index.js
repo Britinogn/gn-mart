@@ -9,6 +9,7 @@ import Service from '../views/services.vue'
 import Price from '../views/price.vue'
 import Review from '../views/reviews.vue'
 import Contact from '../views/contact.vue'
+import Register from '../views/register.vue'
 
 //define the routes
 
@@ -54,6 +55,12 @@ const routes = [
         path: '/contact',
         name: 'Contact',
         component:Contact
+    },
+    
+    {
+        path: '/register',
+        name: 'Register',
+        component:Register
     },
 ]
 

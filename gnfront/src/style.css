@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+
+/* aasdfghj */
+
+.btn{
+    @apply text-shadow-md shadow-lg p-5 lg:text-lg border-2 cursor-pointer  rounded-lg transition -translate-y-[-30px]
+    duration-300 ease-linear;
+};
+
+.card{
+    @apply bg-white text-justify px-5 rounded p-5 border-0 shadow-lg;
+}
+
+.card .card-title{
+    @apply text-xl text-center mt-2 font-bold;
+}
+
+.card .card-text{
+    @apply mt-5  text-gray-500 md:text-lg;
+}

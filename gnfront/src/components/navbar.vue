@@ -1,5 +1,5 @@
 <template>
-    <section class="relative w-full bg-black/35 ">
+    <section class="relative w-full bg-black/15 ">
         <div class="flex items-center justify-between px-4 py-3">
             <!-- Logo -->
             <div>
